@@ -1,5 +1,6 @@
 ---
 title: Home Labbing
+date: 2026-05-05
 tags: [projects]
 image: /content/images/2026/05/image-1.png
 excerpt: "To start this off I had no clue what I was doing... this is just me rambling about my experience on personal projects that I enjoy!"

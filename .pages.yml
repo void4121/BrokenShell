@@ -1,53 +1,76 @@
 media:
   input: content/images
   output: /content/images
+
 content:
   - name: posts
-    label: Posts
+    label: Blog posts
     type: collection
     path: _posts
+    filename: '{year}-{month}-{day}-{primary}.md'
+    view:
+      fields: [title, date, tags, published]
+      primary: title
+      sort: [date, title]
+      search: [title, excerpt, tags]
+      default:
+        sort: date
+        order: desc
     fields:
       - name: title
+        label: Title
         type: string
+        required: true
+      - name: date
+        label: Date
+        type: date
+        description: Shown on the post. Leave as today for new posts.
+      - name: published
+        label: Published
+        type: boolean
+        default: true
+        description: Turn off to keep the post as a draft. It stays saved but won't appear on the site.
       - name: tags
+        label: Tags
         type: string
         list: true
-      - name: image
-        type: image
+        default: [projects]
+        description: Posts tagged "projects" appear on the Projects page.
       - name: excerpt
-        type: string
+        label: Summary
+        type: text
+        description: One or two sentences shown on the post's card on the home page.
+      - name: image
+        label: Cover image
+        type: image
+        description: Optional. Shown at the top of the post.
       - name: body
+        label: Post
         type: rich-text
+
   - name: about
-    label: About
+    label: About page
     type: file
     path: about.md
     fields:
       - name: layout
         type: string
-      - name: title
-        type: string
+        hidden: true
       - name: permalink
         type: string
+        hidden: true
+      - name: title
+        label: Title
+        type: string
+      - name: description
+        label: Tagline
+        type: string
+      - name: image
+        label: Photo
+        type: image
       - name: date
         type: date
-      - name: image
-        type: image
-      - name: description
-        type: string
+        hidden: true
       - name: body
+        label: Page
         type: rich-text
-  - name: home
-    label: Home
-    type: file
-    path: index.md
-    fields:
-      - name: layout
-        type: string
-      - name: permalink
-        type: string
-      - name: description
-        type: string
-      - name: body
-        type: rich-text
-        

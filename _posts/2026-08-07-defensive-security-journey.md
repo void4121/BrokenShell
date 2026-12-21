@@ -1,5 +1,6 @@
 ---
 title: Defensive Security Journey
+date: 2026-08-07
 tags:
   - projects
 image: /content/images/2026/08/Screenshot-2026-07-11-085117.png
