@@ -1,6 +1,8 @@
 media:
-  input: content/images
-  output: /content/images
+  input: assets/images
+  output: /assets/images
+  extensions: [png, jpg, jpeg, gif, webp, svg]
+  rename: safe
 
 content:
   - name: posts

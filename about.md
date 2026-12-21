@@ -3,7 +3,7 @@ layout: page
 title: About Me
 permalink: /about/
 date: 2026-05-04
-image: /content/images/2026/08/TO08quTmSPCX3UrBucK3rQ-2.webp
+image: /assets/images/about-photo.webp
 description: "Network Technician | IT | Programmer | Sys Admin | Security Analyst"
 ---
 Network Technician | IT | Programmer | Sys Admin | Security Analyst
