@@ -82,9 +82,20 @@ content:
     fields:
       - name: layout
         type: string
+        hidden: true
       - name: permalink
         type: string
-      - name: description
+        hidden: true
+      - name: headline
+        label: Headline
         type: string
+        description: The big greeting at the top of the home page.
+        default: Hi, welcome and thanks for visiting my site.
+      - name: description
+        label: Tagline
+        type: string
+        description: The short line under the headline.
       - name: body
+        label: Intro
         type: rich-text
+        description: Optional. A paragraph or two shown under the tagline.
