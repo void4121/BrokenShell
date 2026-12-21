@@ -1,0 +1,53 @@
+media:
+  input: content/images
+  output: /content/images
+content:
+  - name: posts
+    label: Posts
+    type: collection
+    path: _posts
+    fields:
+      - name: title
+        type: string
+      - name: tags
+        type: string
+        list: true
+      - name: image
+        type: image
+      - name: excerpt
+        type: string
+      - name: body
+        type: rich-text
+  - name: about
+    label: About
+    type: file
+    path: about.md
+    fields:
+      - name: layout
+        type: string
+      - name: title
+        type: string
+      - name: permalink
+        type: string
+      - name: date
+        type: date
+      - name: image
+        type: image
+      - name: description
+        type: string
+      - name: body
+        type: rich-text
+  - name: home
+    label: Home
+    type: file
+    path: index.md
+    fields:
+      - name: layout
+        type: string
+      - name: permalink
+        type: string
+      - name: description
+        type: string
+      - name: body
+        type: rich-text
+        
