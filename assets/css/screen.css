@@ -306,7 +306,7 @@ img { max-width: 100%; height: auto; display: block; }
   font-style: italic;
 }
 .single-content hr { border: none; border-top: 1px solid var(--border); margin: 2rem 0; }
-.single-content img { border-radius: 4px; border: 1px solid var(--border); margin: 1.5rem 0; }
+.single-content img { max-width: 100%; height: auto; border-radius: 4px; border: 1px solid var(--border); margin: 1.5rem 0; }
 .single-content pre {
   font-family: var(--mono);
   font-size: 13px;
@@ -402,84 +402,6 @@ img { max-width: 100%; height: auto; display: block; }
   transition: background 0.15s, color 0.15s;
 }
 .error-btn:hover { background: var(--green); color: var(--bg); opacity: 1; }
-
-/* ── GHOST CARD ASSETS (required) ── */
-.kg-width-wide {
-  position: relative;
-  width: 85vw;
-  min-width: 100%;
-  margin-left: calc(50% - 42.5vw);
-  margin-right: calc(50% - 42.5vw);
-}
-.kg-width-full {
-  position: relative;
-  width: 100vw;
-  margin-left: calc(50% - 50vw);
-  margin-right: calc(50% - 50vw);
-}
-.kg-image { max-width: 100%; height: auto; }
-.kg-gallery-container { display: flex; flex-direction: column; margin: 1.5rem 0; }
-.kg-gallery-row { display: flex; gap: 6px; margin-bottom: 6px; }
-.kg-gallery-image img { width: 100%; height: 100%; object-fit: cover; border-radius: 3px; }
-.kg-bookmark-card {
-  background: var(--bg2);
-  border: 1px solid var(--border);
-  border-radius: 6px;
-  padding: 16px;
-  margin: 1.5rem 0;
-  display: flex;
-  gap: 16px;
-}
-.kg-bookmark-content { flex: 1; }
-.kg-bookmark-title { color: var(--text); font-weight: 600; font-size: 14px; margin-bottom: 4px; }
-.kg-bookmark-description { color: var(--muted); font-size: 13px; }
-.kg-bookmark-metadata { font-family: var(--mono); font-size: 11px; color: var(--dim); margin-top: 8px; }
-.kg-bookmark-thumbnail img { width: 120px; height: 80px; object-fit: cover; border-radius: 3px; }
-.kg-callout-card {
-  background: var(--bg2);
-  border-left: 3px solid var(--green);
-  padding: 16px 20px;
-  margin: 1.5rem 0;
-  border-radius: 0 6px 6px 0;
-  display: flex;
-  gap: 12px;
-}
-.kg-callout-text { color: var(--muted); font-size: 14px; line-height: 1.7; }
-.kg-toggle-card { background: var(--bg2); border: 1px solid var(--border); border-radius: 6px; margin: 1.5rem 0; overflow: hidden; }
-.kg-toggle-heading { padding: 14px 16px; cursor: pointer; color: var(--text); font-weight: 600; font-size: 14px; }
-.kg-toggle-content { padding: 0 16px 14px; color: var(--muted); font-size: 14px; }
-.kg-video-card { margin: 1.5rem 0; }
-.kg-video-card video { width: 100%; border-radius: 6px; border: 1px solid var(--border); }
-.kg-audio-card { background: var(--bg2); border: 1px solid var(--border); border-radius: 6px; padding: 16px; margin: 1.5rem 0; }
-.kg-product-card,
-.kg-header-card { background: var(--bg2); border: 1px solid var(--border); border-radius: 6px; padding: 24px; margin: 1.5rem 0; }
-.kg-divider-card { border: none; border-top: 1px solid var(--border); margin: 2rem 0; }
-.kg-button-card { margin: 1.5rem 0; }
-.kg-button-card a {
-  display: inline-block;
-  font-family: var(--mono);
-  font-size: 12px;
-  color: var(--bg);
-  background: var(--green);
-  padding: 10px 24px;
-  border-radius: 3px;
-  letter-spacing: 1px;
-}
-.kg-embed-card { margin: 1.5rem 0; }
-.kg-file-card {
-  background: var(--bg2);
-  border: 1px solid var(--border);
-  border-radius: 6px;
-  padding: 16px;
-  margin: 1.5rem 0;
-  display: flex;
-  gap: 12px;
-  align-items: center;
-}
-.kg-file-card-contents { flex: 1; }
-.kg-file-card-title { color: var(--text); font-weight: 600; font-size: 14px; }
-.kg-file-card-caption { color: var(--muted); font-size: 12px; }
-.kg-file-card-metadata { font-family: var(--mono); font-size: 11px; color: var(--dim); margin-top: 4px; }
 
 /* ── RESPONSIVE ── */
 @media (max-width: 720px) {

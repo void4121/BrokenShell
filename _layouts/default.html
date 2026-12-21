@@ -7,9 +7,6 @@
     <meta name="referrer" content="no-referrer-when-downgrade">
     {% seo %}
     <link rel="alternate" type="application/rss+xml" title="{{ site.title }}" href="{{ '/feed.xml' | relative_url }}">
-    <script defer src="{{ '/public/cards.min.js' | relative_url }}"></script>
-    <link rel="stylesheet" type="text/css" href="{{ '/public/cards.min.css' | relative_url }}">
-    <style>:root {--ghost-accent-color: #FF1A75;}</style>
 </head>
 <body class="{% if page.layout == 'home' %}home-template{% elsif page.layout == 'post' %}post-template{% else %}page-template{% endif %}">
 
