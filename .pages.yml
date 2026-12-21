@@ -9,7 +9,6 @@ content:
     label: Blog posts
     type: collection
     path: _posts
-    filename: '{year}-{month}-{day}-{primary}.md'
     view:
       fields: [title, date, tags, published]
       primary: title
@@ -92,7 +91,7 @@ content:
         label: Headline
         type: string
         description: The big greeting at the top of the home page.
-        default: Hi, welcome and thanks for visiting my site.
+        default: "Hi, welcome and thanks for visiting my site."
       - name: description
         label: Tagline
         type: string
