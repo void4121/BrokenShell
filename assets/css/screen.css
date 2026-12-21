@@ -495,3 +495,6 @@ img { max-width: 100%; height: auto; display: block; }
   .hero-title { font-size: 26px; }
   .single-title { font-size: 22px; }
 }
+
+.hero-intro { margin-top: 12px; }
+.hero-intro p { margin: 0 0 10px; }
