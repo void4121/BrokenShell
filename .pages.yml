@@ -74,3 +74,17 @@ content:
       - name: body
         label: Page
         type: rich-text
+
+  - name: index
+    label: Home page
+    type: file
+    path: index.md
+    fields:
+      - name: layout
+        type: string
+      - name: permalink
+        type: string
+      - name: description
+        type: string
+      - name: body
+        type: rich-text
