@@ -1,5 +1,6 @@
 ---
 title: Offensive Security Journey
+date: 2026-05-05
 tags: [projects]
 excerpt: "Notes on setting up a Kali Linux VM on Proxmox, from initial VM config to NoMachine remote access."
 ---
