@@ -6,6 +6,7 @@
     <link rel="stylesheet" href="{{ '/assets/css/screen.css' | relative_url }}">
     <meta name="referrer" content="no-referrer-when-downgrade">
     {% seo %}
+    <script defer src="{{ '/assets/js/site.js' | relative_url }}"></script>
     <link rel="alternate" type="application/rss+xml" title="{{ site.title }}" href="{{ '/feed.xml' | relative_url }}">
 </head>
 <body class="{% if page.layout == 'home' %}home-template{% elsif page.layout == 'post' %}post-template{% else %}page-template{% endif %}">
