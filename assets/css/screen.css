@@ -418,5 +418,27 @@ img { max-width: 100%; height: auto; display: block; }
   .single-title { font-size: 22px; }
 }
 
-.hero-intro { margin-top: 12px; }
-.hero-intro p { margin: 0 0 10px; }
+.hero-intro { margin-top: 14px; }
+.hero-intro p { margin: 0 0 14px; }
+.hero-intro p:last-child { margin-bottom: 0; }
+
+/* ── EDITOR FORMATTING (Pages CMS) ── */
+.hero-intro u,
+.single-content u { text-decoration: underline; text-underline-offset: 3px; }
+.single-content del,
+.single-content s { color: var(--dim); }
+.single-content table { width: 100%; border-collapse: collapse; margin: 0 0 1.25rem; font-size: 14px; }
+.single-content th,
+.single-content td { border: 1px solid var(--border2); padding: 8px 12px; text-align: left; }
+.single-content th { background: var(--bg2); color: var(--text); }
+.single-content figure { margin: 1.5rem 0; }
+.single-content figcaption { color: var(--muted); font-size: 13px; text-align: center; margin-top: 6px; }
+.single-content ul.task-list { list-style: none; padding-left: 0.25rem; }
+.single-content .task-list-item-checkbox { margin-right: 8px; accent-color: var(--green); }
+
+/* Code colours (Rouge) */
+.highlight .c, .highlight .c1, .highlight .cm, .highlight .cs { color: var(--dim); font-style: italic; }
+.highlight .k, .highlight .kd, .highlight .kn, .highlight .kr, .highlight .nb { color: var(--green); }
+.highlight .s, .highlight .s1, .highlight .s2, .highlight .sh, .highlight .se { color: #ffd700; }
+.highlight .m, .highlight .mi, .highlight .mf, .highlight .nv, .highlight .na { color: #79c0ff; }
+.highlight .o, .highlight .p { color: var(--muted); }
