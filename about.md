@@ -6,6 +6,7 @@ description: >-
   IT, home labs and cybersecurity, learned mostly by breaking things and fixing
   them.
 image: /assets/images/about-photo.webp
+github: https://github.com/void4121
 focus:
   - Home labbing
   - Networking

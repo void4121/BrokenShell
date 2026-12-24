@@ -18,3 +18,4 @@
 <section class="single-content about-content">
     {{ about.content | markdownify }}
 </section>
+{% if about.github and about.github != "" %}<a class="about-link" href="{{ about.github | escape }}">find me on GitHub &rarr;</a>{% endif %}

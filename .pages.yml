@@ -79,6 +79,10 @@ content:
         type: string
         list: true
         description: The short list under the photo. A few words each.
+      - name: github
+        label: GitHub link
+        type: string
+        description: Shown under the text. Leave blank to hide it.
       - name: date
         type: date
         hidden: true
