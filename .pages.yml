@@ -68,11 +68,17 @@ content:
         label: Title
         type: string
       - name: description
-        label: Tagline
+        label: Search description
         type: string
+        description: Shown in search results and link previews, not on the page itself.
       - name: image
         label: Photo
         type: image
+      - name: focus
+        label: What I'm into
+        type: string
+        list: true
+        description: The short list under the photo. A few words each.
       - name: date
         type: date
         hidden: true
