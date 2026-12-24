@@ -1,10 +1,12 @@
 ---
 title: "Palworld on TrueNAS: Stuck on \"Waiting for user info\""
 date: 2026-12-24
-published: false
+published: true
 tags:
   - projects
-excerpt: "I restarted my Palworld server to update it and it never came back up. Turns out Steam was fine and my volume mounts were not."
+excerpt: >-
+  I restarted my Palworld server to update it and it never came back up. Turns
+  out Steam was fine and my volume mounts were not.
 ---
 All I wanted to do was update my Palworld server. That's it. Instead it got stuck here:
 
