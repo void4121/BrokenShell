@@ -1,7 +1,7 @@
 ---
 title: Setting Up Wazuh as My Home Lab SIEM
 date: 2026-12-24
-published: false
+published: true
 pinned: false
 tags:
   - projects
