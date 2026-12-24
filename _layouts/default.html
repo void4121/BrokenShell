@@ -4,6 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <link rel="stylesheet" href="{{ '/assets/css/screen.css' | relative_url }}">
+    <script>try { if (localStorage.getItem("aurora") === "on") document.documentElement.dataset.aurora = "on"; } catch (e) {}</script>
     <meta name="referrer" content="no-referrer-when-downgrade">
     {% seo %}
     <script defer src="{{ '/assets/js/site.js' | relative_url }}"></script>
@@ -19,6 +20,10 @@
             <li class="nav-about{% if page.url == '/about/' %} nav-current{% endif %}"><a href="{{ '/about/' | relative_url }}">About</a></li>
             <li class="nav-projects{% if page.url contains '/tag/projects' %} nav-current{% endif %}"><a href="{{ '/tag/projects/' | relative_url }}">Projects</a></li>
         </ul>
+        <button class="aurora-toggle" id="aurora-toggle" type="button" aria-pressed="false" aria-label="Aurora background" title="Toggle aurora background" hidden>
+            <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" fill="currentColor"><path d="M8 0l1.8 6.2L16 8l-6.2 1.8L8 16l-1.8-6.2L0 8l6.2-1.8z"/></svg>
+            <span class="aurora-label">aurora</span>
+        </button>
     </nav>
 </header>
 
