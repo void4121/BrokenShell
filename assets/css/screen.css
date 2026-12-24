@@ -188,7 +188,7 @@ img { max-width: 100%; height: auto; display: block; }
   margin-left: auto;
 }
 
-.card-pin { font-family: var(--mono); font-size: 10px; color: var(--green); letter-spacing: 2px; }
+.card-pin { font-family: var(--mono); font-size: 14px; line-height: 1; color: var(--green); letter-spacing: 2px; }
 .card.is-pinned { border-color: var(--border2); }
 
 .card-tag {
