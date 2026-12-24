@@ -2,7 +2,7 @@
 layout: home
 permalink: /
 headline: Hi, welcome and thanks for visiting my site.
-description: My Tech Journey
+description: ""
 ---
 **A little corner of the internet where I document my journey through technology, cybersecurity, and everything in between.**
 

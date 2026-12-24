@@ -174,9 +174,8 @@ img { max-width: 100%; height: auto; display: block; }
 
 .card-top {
   display: flex;
-  justify-content: space-between;
   align-items: baseline;
-  gap: 12px;
+  gap: 6px;
 }
 
 .card-date {
@@ -185,18 +184,10 @@ img { max-width: 100%; height: auto; display: block; }
   color: var(--muted);
   letter-spacing: 1px;
   white-space: nowrap;
-  margin-left: auto;
 }
 
 .card-pin { font-family: var(--mono); font-size: 14px; line-height: 1; color: var(--green); letter-spacing: 2px; }
 .card.is-pinned { border-color: var(--border2); }
-
-.card-tag {
-  font-family: var(--mono);
-  font-size: 10px;
-  color: var(--green);
-  letter-spacing: 2px;
-}
 
 .card-title {
   font-size: 16px;
@@ -248,15 +239,6 @@ img { max-width: 100%; height: auto; display: block; }
   border-bottom: 1px solid var(--border);
 }
 
-.single-tag {
-  display: block;
-  font-family: var(--mono);
-  font-size: 11px;
-  color: var(--green);
-  letter-spacing: 3px;
-  margin-bottom: 12px;
-}
-
 .single-title {
   font-size: 28px;
   font-weight: 700;
@@ -269,23 +251,6 @@ img { max-width: 100%; height: auto; display: block; }
   font-family: var(--mono);
   font-size: 11px;
   color: var(--dim);
-  letter-spacing: 1px;
-}
-
-.tag-row {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  margin-top: 14px;
-}
-
-.tag-pill {
-  font-family: var(--mono);
-  font-size: 10px;
-  padding: 3px 10px;
-  border: 1px solid var(--green);
-  color: var(--green);
-  border-radius: 2px;
   letter-spacing: 1px;
 }
 

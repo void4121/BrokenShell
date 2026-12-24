@@ -10,10 +10,10 @@ content:
     type: collection
     path: _posts
     view:
-      fields: [title, date, pinned, tags, published]
+      fields: [title, date, pinned, published]
       primary: title
       sort: [date, title]
-      search: [title, excerpt, tags]
+      search: [title, excerpt]
       default:
         sort: date
         order: desc
@@ -37,11 +37,10 @@ content:
         default: false
         description: Turn on to keep this post at the top of the home page. Everything else is listed below it, newest first.
       - name: tags
-        label: Tags
         type: string
         list: true
         default: [projects]
-        description: Posts tagged "projects" appear on the Projects page.
+        hidden: true
       - name: excerpt
         label: Summary
         type: text
