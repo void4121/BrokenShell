@@ -1,10 +1,12 @@
 ---
-title: "One Lab Network Across Two Proxmox Servers (No Fancy Switch)"
+title: One Lab Network Across Two Proxmox Servers (No Fancy Switch)
 date: 2026-12-24
-published: false
+published: true
 tags:
   - projects
-excerpt: "My OPNsense firewall lives on one server and I wanted the VMs on the other one behind it too. VXLAN did it without buying a new switch."
+excerpt: >-
+  My OPNsense firewall lives on one server and I wanted the VMs on the other one
+  behind it too. VXLAN did it without buying a new switch.
 ---
 In my [home lab post](/home-labbing/) I showed the network topology but never really explained how the two servers connect. This is that part.
 
