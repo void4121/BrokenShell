@@ -69,6 +69,8 @@ img { max-width: 100%; height: auto; display: block; }
 @keyframes blink { 50% { opacity: 0; } }
 
 .back-home {
+  display: inline-block;
+  margin-bottom: 20px;
   font-family: var(--mono);
   font-size: 13px;
   letter-spacing: 1px;
@@ -483,5 +485,4 @@ body::before {
 }
 @media (max-width: 480px) {
   .site-logo { font-size: 12px; letter-spacing: 0; white-space: nowrap; }
-  .back-home { font-size: 12px; letter-spacing: 0; }
 }
