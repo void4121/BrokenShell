@@ -2,6 +2,7 @@
 title: One Lab Network Across Two Proxmox Servers (No Fancy Switch)
 date: 2026-12-24
 published: true
+pinned: false
 tags:
   - projects
 excerpt: >-

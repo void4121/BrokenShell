@@ -1,6 +1,8 @@
 ---
 title: Home Labbing
 date: 2026-05-05
+published: true
+pinned: false
 tags: [projects]
 image: /assets/images/home-labbing-topology.png
 excerpt: "To start this off I had no clue what I was doing... this is just me rambling about my experience on personal projects that I enjoy!"

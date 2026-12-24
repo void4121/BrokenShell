@@ -2,6 +2,7 @@
 title: Getting Rid of the TrueNAS Certificate Warning
 date: 2026-12-24
 published: true
+pinned: false
 tags:
   - projects
 excerpt: >-

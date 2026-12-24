@@ -37,14 +37,6 @@ layout: default
 <div class="section-label">// posts</div>
 
 <main class="card-grid">
-    {% for post in site.posts %}
-    <a class="card" href="{{ post.url | relative_url }}">
-        <div class="card-top">
-            {% if post.tags.size > 0 %}<span class="card-tag">[{{ post.tags | join: ", " }}]</span>{% endif %}
-            <time class="card-date" datetime="{{ post.date | date: "%Y-%m-%d" }}">{{ post.date | date: "%d %b %Y" }}</time>
-        </div>
-        <h2 class="card-title">{{ post.title }}</h2>
-        <p class="card-excerpt">{{ post.excerpt | strip_html | strip_newlines | truncate: 160 }}</p>
-    </a>
-    {% endfor %}
+    {% for post in site.posts %}{% if post.pinned == true %}{% include post-card.html post=post %}{% endif %}{% endfor %}
+    {% for post in site.posts %}{% unless post.pinned == true %}{% include post-card.html post=post %}{% endunless %}{% endfor %}
 </main>
