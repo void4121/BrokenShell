@@ -1,8 +1,8 @@
 ---
 title: I'm Studying for the CySA+ (CS0-004)
 date: 2026-12-24
-published: false
-pinned: false
+published: true
+pinned: true
 tags:
   - projects
 excerpt: >-
