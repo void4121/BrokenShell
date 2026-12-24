@@ -97,15 +97,10 @@ content:
       - name: permalink
         type: string
         hidden: true
-      - name: headline
-        label: Headline
-        type: string
-        description: The big greeting at the top of the home page.
-        default: "Hi, welcome and thanks for visiting my site."
       - name: description
         label: Tagline
         type: string
-        description: The short line under the headline.
+        description: Optional. A short line above the intro.
       - name: body
         label: Intro
         type: rich-text
