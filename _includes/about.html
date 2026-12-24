@@ -1,0 +1,20 @@
+{% comment %} The About Me block. Text, photo and list all come from about.md. {% endcomment %}
+{% assign about = site.pages | where: "url", "/about/" | first %}
+<header class="about-header">
+    {% if about.image %}
+    <div class="about-scene">
+        <img class="about-glow" src="{{ about.image | relative_url }}" alt="" aria-hidden="true">
+        <img class="about-photo" src="{{ about.image | relative_url }}" alt="Pixel art of someone in headphones at a desk with two monitors, at night">
+    </div>
+    {% endif %}
+    <{{ include.heading }} class="about-title">{{ about.title }}</{{ include.heading }}>
+</header>
+{% if about.focus and about.focus.size > 0 %}
+<ul class="about-focus">
+    {% for item in about.focus %}<li>{{ item | escape }}</li>
+    {% endfor %}
+</ul>
+{% endif %}
+<section class="single-content about-content">
+    {{ about.content | markdownify }}
+</section>

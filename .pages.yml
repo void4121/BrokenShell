@@ -54,7 +54,7 @@ content:
         type: rich-text
 
   - name: about
-    label: About page
+    label: About Me
     type: file
     path: about.md
     fields:

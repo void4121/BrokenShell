@@ -34,9 +34,15 @@ layout: default
     </div>
 </section>
 
-<div class="section-label">// posts</div>
-
-<main class="card-grid">
-    {% for post in site.posts %}{% if post.pinned == true %}{% include post-card.html post=post %}{% endif %}{% endfor %}
-    {% for post in site.posts %}{% unless post.pinned == true %}{% include post-card.html post=post %}{% endunless %}{% endfor %}
-</main>
+<div class="home-columns">
+    <main>
+        <div class="section-label">// posts</div>
+        <div class="card-grid">
+            {% for post in site.posts %}{% if post.pinned == true %}{% include post-card.html post=post %}{% endif %}{% endfor %}
+            {% for post in site.posts %}{% unless post.pinned == true %}{% include post-card.html post=post %}{% endunless %}{% endfor %}
+        </div>
+    </main>
+    <aside class="home-about">
+        {% include about.html heading="h2" %}
+    </aside>
+</div>

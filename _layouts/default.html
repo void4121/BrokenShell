@@ -13,12 +13,7 @@
 
 <header class="site-header">
     <a class="site-logo" href="{{ '/' | relative_url }}">[ {{ site.title }} ]<span class="cursor-blink"></span></a>
-    <nav class="site-nav">
-        <ul class="nav">
-            <li class="nav-home{% if page.url == '/' %} nav-current{% endif %}"><a href="{{ '/' | relative_url }}">Home</a></li>
-            <li class="nav-about{% if page.url == '/about/' %} nav-current{% endif %}"><a href="{{ '/about/' | relative_url }}">About</a></li>
-        </ul>
-    </nav>
+    {% unless page.url == '/' %}<a class="back-home" href="{{ '/' | relative_url }}">&larr; back to home</a>{% endunless %}
 </header>
 
 {{ content }}

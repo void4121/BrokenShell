@@ -2,27 +2,5 @@
 layout: default
 ---
 <main class="about">
-    <article>
-        <header class="about-header">
-            {% if page.image %}
-            <div class="about-scene">
-                <img class="about-glow" src="{{ page.image | relative_url }}" alt="" aria-hidden="true">
-                <img class="about-photo" src="{{ page.image | relative_url }}" alt="Pixel art of someone in headphones at a desk with two monitors, at night">
-            </div>
-            {% endif %}
-            <h1 class="about-title">{{ page.title }}</h1>
-        </header>
-        {% if page.focus and page.focus.size > 0 %}
-        <ul class="about-focus">
-            {% for item in page.focus %}<li>{{ item | escape }}</li>
-            {% endfor %}
-        </ul>
-        {% endif %}
-        <section class="single-content about-content">
-            {{ content }}
-        </section>
-        <div class="back-link">
-            <a href="{{ '/' | relative_url }}">&larr; back to home</a>
-        </div>
-    </article>
+    {% include about.html heading="h1" %}
 </main>
