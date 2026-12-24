@@ -1,10 +1,12 @@
 ---
-title: "Getting Rid of the TrueNAS Certificate Warning"
+title: Getting Rid of the TrueNAS Certificate Warning
 date: 2026-12-24
-published: false
+published: true
 tags:
   - projects
-excerpt: "TrueNAS 25.10 took out its built-in certificate authority. Here's how I made my own with OpenSSL so the browser stops yelling at me."
+excerpt: >-
+  TrueNAS 25.10 took out its built-in certificate authority. Here's how I made
+  my own with OpenSSL so the browser stops yelling at me.
 ---
 You know the page. "Your connection is not private." You click Advanced, you click Continue, you do it again tomorrow. I got tired of it.
 
