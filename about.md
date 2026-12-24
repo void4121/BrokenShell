@@ -1,15 +1,20 @@
 ---
-layout: page
+layout: about
 title: About Me
 permalink: /about/
 date: 2026-05-04
 image: /assets/images/about-photo.webp
-description: "Network Technician | IT | Programmer | Sys Admin | Security Analyst"
+description: "IT, home labs and cybersecurity, learned mostly by breaking things and fixing them."
+focus:
+  - Home labs
+  - Networking
+  - Linux
+  - Incident response
+  - Programming
+  - CTFs
 ---
-Network Technician | IT | Programmer | Sys Admin | Security Analyst
+I've spent several years in IT, between professional and freelance work, doing repair, networking, programming and security. Security is the part that stuck, and right now I'm [studying for the CySA+](/studying-for-cysa-plus/).
 
-Experienced in IT with a strong background in programming, IT repair, networking, and cyber security. With several years of combined professional and freelance experience in the IT industry, I am dedicated to continuously expanding my knowledge and skills. Currently preparing for the Security+ exam, I am passionate about cyber security and enjoy educating others about technology. I have a particular interest in participating in Capture the Flag (CTF) competitions, honing my skills in real-world scenarios.
+At home I run two Proxmox servers that eat electricity and make my room very loud. They host an OPNsense firewall, Wazuh for security monitoring, and game servers I've managed to lose more than once. I also built [LogLens](/loglens/), an incident response tool for small teams that are tired of juggling logs, notes and reports.
 
-My career goal is to work in an environment that fosters constant learning and provides exposure to diverse technologies. Beyond my professional pursuits, I enjoy building computers for fun and recently begun exploring the world of 3D printing.
-
-What sets me apart is my unwavering discipline and drive to learn. I thrive on challenges and possess a tenacity to find solutions even in the face of unfamiliar problems. Let's connect and explore opportunities to collaborate in the dynamic world of IT.
+Away from the servers, I'm into Capture the Flag competitions, building PCs and 3D printing. This site is where I write down what I tried, what broke and how I fixed it.
