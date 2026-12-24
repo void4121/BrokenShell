@@ -1,10 +1,12 @@
 ---
-title: "I Locked Myself Out of My Own Proxmox Cluster"
+title: I Locked Myself Out of My Own Proxmox Cluster
 date: 2026-12-24
-published: false
+published: true
 tags:
   - projects
-excerpt: "Two nodes, one bad hosts file and no web GUI. How I got my Proxmox cluster talking again, and the fix I still haven't done."
+excerpt: >-
+  Two nodes, one bad hosts file and no web GUI. How I got my Proxmox cluster
+  talking again, and the fix I still haven't done.
 ---
 I have two Proxmox servers, so of course I put them in a cluster. One screen to manage everything, looks cool, what could go wrong?
 
