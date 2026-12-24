@@ -1,7 +1,7 @@
 ---
 title: Kali Was Painfully Slow on Proxmox, So I Started Over
 date: 2026-12-24
-published: false
+published: true
 pinned: false
 tags:
   - projects
