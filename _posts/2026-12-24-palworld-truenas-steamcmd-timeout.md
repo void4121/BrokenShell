@@ -2,6 +2,7 @@
 title: "Palworld on TrueNAS: Stuck on \"Waiting for user info\""
 date: 2026-12-24
 published: true
+pinned: false
 tags:
   - projects
 excerpt: >-

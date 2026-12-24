@@ -2,6 +2,7 @@
 title: I Locked Myself Out of My Own Proxmox Cluster
 date: 2026-12-24
 published: true
+pinned: false
 tags:
   - projects
 excerpt: >-

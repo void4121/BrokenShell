@@ -10,7 +10,7 @@ content:
     type: collection
     path: _posts
     view:
-      fields: [title, date, tags, published]
+      fields: [title, date, pinned, tags, published]
       primary: title
       sort: [date, title]
       search: [title, excerpt, tags]
@@ -31,6 +31,11 @@ content:
         type: boolean
         default: true
         description: Turn off to keep the post as a draft. It stays saved but won't appear on the site.
+      - name: pinned
+        label: Pinned
+        type: boolean
+        default: false
+        description: Turn on to keep this post at the top of the home page. Everything else is listed below it, newest first.
       - name: tags
         label: Tags
         type: string

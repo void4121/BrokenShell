@@ -39,25 +39,3 @@
     document.querySelectorAll(".single-content, .hero-intro").forEach(underline);
   });
 })();
-
-// Aurora background toggle. The choice is remembered in this browser;
-// a small script in the page head applies it before the first paint.
-(function () {
-  var button = document.getElementById("aurora-toggle");
-  if (!button) return;
-  var root = document.documentElement;
-
-  function sync() {
-    button.setAttribute("aria-pressed", String(root.dataset.aurora === "on"));
-  }
-
-  button.addEventListener("click", function () {
-    var next = root.dataset.aurora === "on" ? "off" : "on";
-    root.dataset.aurora = next;
-    try { localStorage.setItem("aurora", next); } catch (e) {}
-    sync();
-  });
-
-  sync();
-  button.hidden = false;
-})();
