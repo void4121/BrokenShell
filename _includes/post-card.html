@@ -1,7 +1,7 @@
 {% assign post = include.post %}
 <a class="card{% if post.pinned == true %} is-pinned{% endif %}" href="{{ post.url | relative_url }}">
     <div class="card-top">
-        {% if post.pinned == true %}<span class="card-pin">&#9733; pinned</span>{% endif %}
+        {% if post.pinned == true %}<span class="card-pin" role="img" aria-label="Pinned" title="Pinned">&#9733;</span>{% endif %}
         {% if post.tags.size > 0 %}<span class="card-tag">[{{ post.tags | join: ", " }}]</span>{% endif %}
         <time class="card-date" datetime="{{ post.date | date: "%Y-%m-%d" }}">{{ post.date | date: "%d %b %Y" }}</time>
     </div>

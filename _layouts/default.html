@@ -3,10 +3,10 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link rel="stylesheet" href="{{ '/assets/css/screen.css' | relative_url }}">
+    <link rel="stylesheet" href="{{ '/assets/css/screen.css' | relative_url }}?v={{ site.time | date: '%s' }}">
     <meta name="referrer" content="no-referrer-when-downgrade">
     {% seo %}
-    <script defer src="{{ '/assets/js/site.js' | relative_url }}"></script>
+    <script defer src="{{ '/assets/js/site.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
     <link rel="alternate" type="application/rss+xml" title="{{ site.title }}" href="{{ '/feed.xml' | relative_url }}">
 </head>
 <body class="{% if page.layout == 'home' %}home-template{% elsif page.layout == 'post' %}post-template{% else %}page-template{% endif %}">
