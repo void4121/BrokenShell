@@ -1,6 +1,10 @@
 title: Broken Shell
 url: "https://brokenshell.net"
 author: skipper
+# Shown in search results and link previews for pages without their own summary.
+description: >-
+  Home labs, networking, Linux and cybersecurity. What I'm learning, what I'm
+  building, and the things I've broken (and hopefully fixed).
 
 markdown: kramdown
 kramdown:

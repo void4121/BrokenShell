@@ -1,0 +1,28 @@
+{% comment %}
+  Search and link preview tags. Pages with a cover image use it as the preview
+  picture. Pages without one use share-card.jpg, and so do WebP covers, because
+  some sites can't show WebP in a preview.
+  The title is written here because the plugin would add the site description
+  to the home page's browser tab.
+{% endcomment %}
+{% capture tags %}{% seo title=false %}{% endcapture %}
+{% assign card = '/assets/images/share-card.jpg' | absolute_url %}
+{% assign use_card = false %}
+{% if page.image == nil %}
+  {% assign use_card = true %}
+  {% capture card_tags %}<meta property="og:image" content="{{ card }}" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="{{ card }}" />{% endcapture %}
+  {% assign tags = tags | replace: '<meta name="twitter:card" content="summary" />', card_tags %}
+{% elsif page.image == "" or page.image contains ".webp" %}
+  {% assign use_card = true %}
+  {% if page.image == "" %}{% assign cover = page.url | absolute_url %}{% else %}{% assign cover = page.image | absolute_url %}{% endif %}
+  {% capture from %}:image" content="{{ cover }}"{% endcapture %}
+  {% capture to %}:image" content="{{ card }}"{% endcapture %}
+  {% assign tags = tags | replace: from, to %}
+{% endif %}
+<title>{% if page.title and page.title != site.title %}{{ page.title | markdownify | strip_html | strip | escape_once }} | {% endif %}{{ site.title }}</title>
+{{ tags }}
+{% if use_card %}<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Broken Shell, next to pixel art of someone in headphones at a desk with two monitors" />{% endif %}
