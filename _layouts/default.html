@@ -17,7 +17,6 @@
         <ul class="nav">
             <li class="nav-home{% if page.url == '/' %} nav-current{% endif %}"><a href="{{ '/' | relative_url }}">Home</a></li>
             <li class="nav-about{% if page.url == '/about/' %} nav-current{% endif %}"><a href="{{ '/about/' | relative_url }}">About</a></li>
-            <li class="nav-projects{% if page.url contains '/tag/projects' %} nav-current{% endif %}"><a href="{{ '/tag/projects/' | relative_url }}">Projects</a></li>
         </ul>
     </nav>
 </header>

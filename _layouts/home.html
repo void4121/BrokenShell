@@ -5,7 +5,7 @@ layout: default
     <div class="hero-left">
         <p class="hero-eyebrow">// Portfolio &amp; Blog</p>
         <h1 class="hero-title">{{ page.headline | default: "Hi, welcome and thanks for visiting my site." }}</h1>
-        <p class="hero-desc">{{ page.description | default: site.description }}</p>
+        {% if page.description and page.description != "" %}<p class="hero-desc">{{ page.description }}</p>{% endif %}
         {% assign intro = content | strip %}{% if intro != "" %}<div class="hero-desc hero-intro">{{ content }}</div>{% endif %}
     </div>
     <div class="hero-art">
