@@ -1,17 +1,21 @@
 ---
 layout: about
-title: About Me
 permalink: /about/
-date: 2026-05-04
+title: About Me
+description: >-
+  IT, home labs and cybersecurity, learned mostly by breaking things and fixing
+  them.
 image: /assets/images/about-photo.webp
-description: "IT, home labs and cybersecurity, learned mostly by breaking things and fixing them."
 focus:
-  - Home labs
+  - Home labbing
   - Networking
   - Linux
-  - Incident response
+  - Cyber Security
   - Programming
-  - CTFs
+  - 3D printing
+  - Professional Tinkerer
+  - System Administration
+date: 2026-05-04
 ---
 I've spent several years in IT, between professional and freelance work, doing repair, networking, programming and security. Security is the part that stuck, and right now I'm [studying for the CySA+](/studying-for-cysa-plus/).
 
